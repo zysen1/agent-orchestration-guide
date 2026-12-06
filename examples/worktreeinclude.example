@@ -1,0 +1,14 @@
+# 示例，不是生效配置。
+#
+# Orca 读取的是仓库根目录上、名字正好叫 .worktreeinclude 的文件。
+# 本仓库 scripts/new-worktrees.sh 不会按这个清单复制文件。
+# 把下面的路径改成你自己的、并且确认它们已经被 Git 忽略，
+# 再决定要不要复制成仓库根目录的 .worktreeinclude。
+# 每一行是一个字面路径。Orca 文档写明：目前不支持通配符。
+# 被 Git 跟踪的路径、不存在的路径、没有被忽略的路径，Orca 不会复制。
+#
+# 密钥会因此出现在每一棵新工作树里。不要把不该扩散的秘密写进去。
+
+# .env
+# .env.local
+# .vscode/settings.json
